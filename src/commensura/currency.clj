@@ -1082,13 +1082,6 @@
   ([amount]     (r/of "BTC" amount))
   ([a b & more] (apply r/of "BTC" a b more)))
 
-(defn BTG
-  "BTG (live rate): (BTG) => 1 BTG; (BTG amount) => that many BTG;
-  (BTG a b …) => a·b·… BTG^n (arity → exponent, like a unit)."
-  ([]           (r/of "BTG"))
-  ([amount]     (r/of "BTG" amount))
-  ([a b & more] (apply r/of "BTG" a b more)))
-
 (defn BTN
   "BTN (live rate): (BTN) => 1 BTN; (BTN amount) => that many BTN;
   (BTN a b …) => a·b·… BTN^n (arity → exponent, like a unit)."
@@ -1263,13 +1256,6 @@
   ([]           (r/of "CELR"))
   ([amount]     (r/of "CELR" amount))
   ([a b & more] (apply r/of "CELR" a b more)))
-
-(defn CET
-  "CET (live rate): (CET) => 1 CET; (CET amount) => that many CET;
-  (CET a b …) => a·b·… CET^n (arity → exponent, like a unit)."
-  ([]           (r/of "CET"))
-  ([amount]     (r/of "CET" amount))
-  ([a b & more] (apply r/of "CET" a b more)))
 
 (defn CETH
   "CETH (live rate): (CETH) => 1 CETH; (CETH amount) => that many CETH;
@@ -1774,13 +1760,6 @@
   ([]           (r/of "DGB"))
   ([amount]     (r/of "DGB" amount))
   ([a b & more] (apply r/of "DGB" a b more)))
-
-(defn DHN
-  "DHN (live rate): (DHN) => 1 DHN; (DHN amount) => that many DHN;
-  (DHN a b …) => a·b·… DHN^n (arity → exponent, like a unit)."
-  ([]           (r/of "DHN"))
-  ([amount]     (r/of "DHN" amount))
-  ([a b & more] (apply r/of "DHN" a b more)))
 
 (defn DIA
   "DIA (live rate): (DIA) => 1 DIA; (DIA amount) => that many DIA;
@@ -2349,13 +2328,6 @@
   ([amount]     (r/of "FTM" amount))
   ([a b & more] (apply r/of "FTM" a b more)))
 
-(defn FTW
-  "FTW (live rate): (FTW) => 1 FTW; (FTW amount) => that many FTW;
-  (FTW a b …) => a·b·… FTW^n (arity → exponent, like a unit)."
-  ([]           (r/of "FTW"))
-  ([amount]     (r/of "FTW" amount))
-  ([a b & more] (apply r/of "FTW" a b more)))
-
 (defn FUN1
   "FUN1 (live rate): (FUN1) => 1 FUN1; (FUN1 amount) => that many FUN1;
   (FUN1 a b …) => a·b·… FUN1^n (arity → exponent, like a unit)."
@@ -2664,13 +2636,6 @@
   ([amount]     (r/of "GWEI" amount))
   ([a b & more] (apply r/of "GWEI" a b more)))
 
-(defn GXC
-  "GXC (live rate): (GXC) => 1 GXC; (GXC amount) => that many GXC;
-  (GXC a b …) => a·b·… GXC^n (arity → exponent, like a unit)."
-  ([]           (r/of "GXC"))
-  ([amount]     (r/of "GXC" amount))
-  ([a b & more] (apply r/of "GXC" a b more)))
-
 (defn GYD
   "GYD (live rate): (GYD) => 1 GYD; (GYD amount) => that many GYD;
   (GYD a b …) => a·b·… GYD^n (arity → exponent, like a unit)."
@@ -2684,13 +2649,6 @@
   ([]           (r/of "GYEN"))
   ([amount]     (r/of "GYEN" amount))
   ([a b & more] (apply r/of "GYEN" a b more)))
-
-(defn H2O
-  "H2O (live rate): (H2O) => 1 H2O; (H2O amount) => that many H2O;
-  (H2O a b …) => a·b·… H2O^n (arity → exponent, like a unit)."
-  ([]           (r/of "H2O"))
-  ([amount]     (r/of "H2O" amount))
-  ([a b & more] (apply r/of "H2O" a b more)))
 
 (defn HBAR
   "HBAR (live rate): (HBAR) => 1 HBAR; (HBAR amount) => that many HBAR;
@@ -3987,13 +3945,6 @@
   ([amount]     (r/of "MTD" amount))
   ([a b & more] (apply r/of "MTD" a b more)))
 
-(defn MTL
-  "MTL (live rate): (MTL) => 1 MTL; (MTL amount) => that many MTL;
-  (MTL a b …) => a·b·… MTL^n (arity → exponent, like a unit)."
-  ([]           (r/of "MTL"))
-  ([amount]     (r/of "MTL" amount))
-  ([a b & more] (apply r/of "MTL" a b more)))
-
 (defn MUBI
   "MUBI (live rate): (MUBI) => 1 MUBI; (MUBI amount) => that many MUBI;
   (MUBI a b …) => a·b·… MUBI^n (arity → exponent, like a unit)."
@@ -4021,13 +3972,6 @@
   ([]           (r/of "MUR"))
   ([amount]     (r/of "MUR" amount))
   ([a b & more] (apply r/of "MUR" a b more)))
-
-(defn MURA
-  "MURA (live rate): (MURA) => 1 MURA; (MURA amount) => that many MURA;
-  (MURA a b …) => a·b·… MURA^n (arity → exponent, like a unit)."
-  ([]           (r/of "MURA"))
-  ([amount]     (r/of "MURA" amount))
-  ([a b & more] (apply r/of "MURA" a b more)))
 
 (defn MUSD
   "MUSD (live rate): (MUSD) => 1 MUSD; (MUSD amount) => that many MUSD;
@@ -4897,13 +4841,6 @@
   ([amount]     (r/of "PUMP" amount))
   ([a b & more] (apply r/of "PUMP" a b more)))
 
-(defn PUMPBTC
-  "PUMPBTC (live rate): (PUMPBTC) => 1 PUMPBTC; (PUMPBTC amount) => that many PUMPBTC;
-  (PUMPBTC a b …) => a·b·… PUMPBTC^n (arity → exponent, like a unit)."
-  ([]           (r/of "PUMPBTC"))
-  ([amount]     (r/of "PUMPBTC" amount))
-  ([a b & more] (apply r/of "PUMPBTC" a b more)))
-
 (defn PUNDIAI
   "PUNDIAI (live rate): (PUNDIAI) => 1 PUNDIAI; (PUNDIAI amount) => that many PUNDIAI;
   (PUNDIAI a b …) => a·b·… PUNDIAI^n (arity → exponent, like a unit)."
@@ -4966,13 +4903,6 @@
   ([]           (r/of "QFI"))
   ([amount]     (r/of "QFI" amount))
   ([a b & more] (apply r/of "QFI" a b more)))
-
-(defn QGOLD
-  "QGOLD (live rate): (QGOLD) => 1 QGOLD; (QGOLD amount) => that many QGOLD;
-  (QGOLD a b …) => a·b·… QGOLD^n (arity → exponent, like a unit)."
-  ([]           (r/of "QGOLD"))
-  ([amount]     (r/of "QGOLD" amount))
-  ([a b & more] (apply r/of "QGOLD" a b more)))
 
 (defn QI
   "QI (live rate): (QI) => 1 QI; (QI amount) => that many QI;
@@ -5709,13 +5639,6 @@
   ([amount]     (r/of "STABLE" amount))
   ([a b & more] (apply r/of "STABLE" a b more)))
 
-(defn STAU
-  "STAU (live rate): (STAU) => 1 STAU; (STAU amount) => that many STAU;
-  (STAU a b …) => a·b·… STAU^n (arity → exponent, like a unit)."
-  ([]           (r/of "STAU"))
-  ([amount]     (r/of "STAU" amount))
-  ([a b & more] (apply r/of "STAU" a b more)))
-
 (defn STBTC
   "STBTC (live rate): (STBTC) => 1 STBTC; (STBTC amount) => that many STBTC;
   (STBTC a b …) => a·b·… STBTC^n (arity → exponent, like a unit)."
@@ -5919,13 +5842,6 @@
   ([amount]     (r/of "SXT" amount))
   ([a b & more] (apply r/of "SXT" a b more)))
 
-(defn SYBTC
-  "SYBTC (live rate): (SYBTC) => 1 SYBTC; (SYBTC amount) => that many SYBTC;
-  (SYBTC a b …) => a·b·… SYBTC^n (arity → exponent, like a unit)."
-  ([]           (r/of "SYBTC"))
-  ([amount]     (r/of "SYBTC" amount))
-  ([a b & more] (apply r/of "SYBTC" a b more)))
-
 (defn SYLO
   "SYLO (live rate): (SYLO) => 1 SYLO; (SYLO amount) => that many SYLO;
   (SYLO a b …) => a·b·… SYLO^n (arity → exponent, like a unit)."
@@ -6059,13 +5975,6 @@
   ([amount]     (r/of "TJS" amount))
   ([a b & more] (apply r/of "TJS" a b more)))
 
-(defn TKX
-  "TKX (live rate): (TKX) => 1 TKX; (TKX amount) => that many TKX;
-  (TKX a b …) => a·b·… TKX^n (arity → exponent, like a unit)."
-  ([]           (r/of "TKX"))
-  ([amount]     (r/of "TKX" amount))
-  ([a b & more] (apply r/of "TKX" a b more)))
-
 (defn TMT
   "TMT (live rate): (TMT) => 1 TMT; (TMT amount) => that many TMT;
   (TMT a b …) => a·b·… TMT^n (arity → exponent, like a unit)."
@@ -6107,13 +6016,6 @@
   ([]           (r/of "TOP"))
   ([amount]     (r/of "TOP" amount))
   ([a b & more] (apply r/of "TOP" a b more)))
-
-(defn TOPIA
-  "TOPIA (live rate): (TOPIA) => 1 TOPIA; (TOPIA amount) => that many TOPIA;
-  (TOPIA a b …) => a·b·… TOPIA^n (arity → exponent, like a unit)."
-  ([]           (r/of "TOPIA"))
-  ([amount]     (r/of "TOPIA" amount))
-  ([a b & more] (apply r/of "TOPIA" a b more)))
 
 (defn TOSHI
   "TOSHI (live rate): (TOSHI) => 1 TOSHI; (TOSHI amount) => that many TOSHI;
@@ -6367,13 +6269,6 @@
   ([amount]     (r/of "USD1" amount))
   ([a b & more] (apply r/of "USD1" a b more)))
 
-(defn USDA
-  "USDA (live rate): (USDA) => 1 USDA; (USDA amount) => that many USDA;
-  (USDA a b …) => a·b·… USDA^n (arity → exponent, like a unit)."
-  ([]           (r/of "USDA"))
-  ([amount]     (r/of "USDA" amount))
-  ([a b & more] (apply r/of "USDA" a b more)))
-
 (defn USDB
   "USDB (live rate): (USDB) => 1 USDB; (USDB amount) => that many USDB;
   (USDB a b …) => a·b·… USDB^n (arity → exponent, like a unit)."
@@ -6604,13 +6499,6 @@
   ([]           (r/of "VND"))
   ([amount]     (r/of "VND" amount))
   ([a b & more] (apply r/of "VND" a b more)))
-
-(defn VNST
-  "VNST (live rate): (VNST) => 1 VNST; (VNST amount) => that many VNST;
-  (VNST a b …) => a·b·… VNST^n (arity → exponent, like a unit)."
-  ([]           (r/of "VNST"))
-  ([amount]     (r/of "VNST" amount))
-  ([a b & more] (apply r/of "VNST" a b more)))
 
 (defn VOXEL
   "VOXEL (live rate): (VOXEL) => 1 VOXEL; (VOXEL amount) => that many VOXEL;
@@ -6884,13 +6772,6 @@
   ([]           (r/of "WSTETH"))
   ([amount]     (r/of "WSTETH" amount))
   ([a b & more] (apply r/of "WSTETH" a b more)))
-
-(defn WSTUSR
-  "WSTUSR (live rate): (WSTUSR) => 1 WSTUSR; (WSTUSR amount) => that many WSTUSR;
-  (WSTUSR a b …) => a·b·… WSTUSR^n (arity → exponent, like a unit)."
-  ([]           (r/of "WSTUSR"))
-  ([amount]     (r/of "WSTUSR" amount))
-  ([a b & more] (apply r/of "WSTUSR" a b more)))
 
 (defn XAF
   "XAF (live rate): (XAF) => 1 XAF; (XAF amount) => that many XAF;
